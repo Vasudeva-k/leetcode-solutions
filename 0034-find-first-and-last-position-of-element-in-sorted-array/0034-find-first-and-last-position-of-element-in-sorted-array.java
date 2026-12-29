@@ -7,14 +7,7 @@ class Solution {
   
 
    return new int[]{first,last};
-
-
-
-
-
-
-
-    }
+ }
     private int firstOccurence(int[] nums,int target){
       int low=0;
       int high=nums.length-1;
